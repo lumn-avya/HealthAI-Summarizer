@@ -1,2 +1,2 @@
 # HealthAI-Summarizer
-A systematic system for summarizing medical reports to understand them through graphs, medical glossary, 3D models, suggestions for valid questions and nearest clinic centers of required specialists.
+A systematic system for summarizing medical reports to understand them through graphs, medical glossary, 3D models and suggestions for valid questions and nearest clinic centers of required specialists.
